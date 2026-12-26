@@ -12,7 +12,7 @@ repo: https://github.com/LeenHawk/GProxy
 support: https://github.com/LeenHawk/GProxy/issues
 submitter: Mffff4
 submission: https://github.com/Mffff4/umbrel-app-store
-icon: https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/network.svg
+icon: https://raw.githubusercontent.com/LeenHawk/GProxy/fcd921616a10528d06a2571f1ec84ed8ee3fa746/console/public/apple-touch-icon.png
 gallery: []
 dependencies: []
 path: ""

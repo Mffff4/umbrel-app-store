@@ -12,7 +12,7 @@ repo: https://github.com/SoftFever/OrcaSlicer
 support: https://github.com/SoftFever/OrcaSlicer/issues
 submitter: Mffff4
 submission: https://github.com/Mffff4/umbrel-app-store
-icon: https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/layers.svg
+icon: https://raw.githubusercontent.com/OrcaSlicer/OrcaSlicer/47622d3810dc1e2e501e58e681f415eb8087f363/resources/images/OrcaSlicer_192px.png
 gallery: []
 dependencies: []
 path: ""
