@@ -1,0 +1,20 @@
+services:
+  app_proxy:
+    environment:
+      APP_HOST: ${GATEWAY_IP}
+      APP_PORT: 18766
+  server:
+    image: ghcr.io/esalwey/tvsign:1@sha256:dbdd65f0bba41ffcb30333deffae3295d0cf16b6bf2ff53a4f2aec1c95502e5b
+    restart: unless-stopped
+    network_mode: host
+    security_opt:
+      - no-new-privileges:true
+    stop_grace_period: 5m
+    environment:
+      TZ: "${TZ:-UTC}"
+      PUID: "1000"
+      PGID: "1000"
+      TVSIGN_HOST: ${GATEWAY_IP}
+      TVSIGN_PORT: "18766"
+    volumes:
+      - ${APP_DATA_DIR}/data/tvsign:/data

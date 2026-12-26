@@ -1,0 +1,21 @@
+manifestVersion: 1
+id: mffff-tvsign
+storage:
+  dataRoot: data
+name: tvsign
+tagline: Подпись и обновление приложений Apple TV
+category: Utilities
+version: "1.0.2"
+port: 18765
+description: >-
+  Автоматическая подпись и обновление приложений Apple TV. При первом запуске код настройки находится в файле data/tvsign/setup-code.txt в данных приложения. Храните данные в секрете: они содержат сессии, ключи и данные сопряжения. Новая установка не переносит существующие данные. Не запускайте две настроенные копии с одним Apple ID: они могут отозвать сертификаты друг друга. Для обнаружения устройств используется сеть хоста.
+developer: esalwey
+website: https://github.com/esalwey/tvsign
+repo: https://github.com/esalwey/tvsign
+support: https://github.com/esalwey/tvsign/issues
+submitter: Mffff4
+submission: https://github.com/Mffff4/umbrel-app-store
+icon: https://raw.githubusercontent.com/esalwey/tvsign/17b57b4bcae160cee1263b205cb170e700383a7f/web/icon-512.png
+gallery: []
+dependencies: []
+path: ""
