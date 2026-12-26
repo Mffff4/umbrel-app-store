@@ -1,0 +1,20 @@
+manifestVersion: 1
+id: mffff-gproxy
+name: GProxy
+tagline: Шлюз для моделей ИИ
+category: AI
+version: "cc60fd5"
+port: 18787
+description: Шлюз для моделей ИИ. Используйте отдельные ключи для клиентов. Внешние API-клиенты должны пройти авторизацию Umbrel. Сборка для ARM64. Новая установка без импорта данных.
+developer: LeenHawk
+website: https://github.com/LeenHawk/GProxy
+repo: https://github.com/LeenHawk/GProxy
+support: https://github.com/LeenHawk/GProxy/issues
+submitter: Mffff4
+submission: https://github.com/Mffff4/umbrel-app-store
+icon: https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/network.svg
+gallery: []
+dependencies: []
+path: ""
+defaultUsername: admin
+deterministicPassword: true

@@ -1,0 +1,18 @@
+manifestVersion: 1
+id: mffff-orcaslicer
+name: OrcaSlicer
+tagline: Подготовка моделей к 3D-печати в браузере
+category: Productivity
+version: "2.5.4-ls60"
+port: 13001
+description: Подготовка моделей к 3D-печати в браузере. Открывайте через HTTPS Umbrel для работы удалённого рабочего стола. Сборка для ARM64. Новая установка без импорта данных.
+developer: SoftFever
+website: https://github.com/SoftFever/OrcaSlicer
+repo: https://github.com/SoftFever/OrcaSlicer
+support: https://github.com/SoftFever/OrcaSlicer/issues
+submitter: Mffff4
+submission: https://github.com/Mffff4/umbrel-app-store
+icon: https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/layers.svg
+gallery: []
+dependencies: []
+path: ""
